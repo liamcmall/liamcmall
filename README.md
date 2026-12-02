@@ -1,9 +1,17 @@
-<h1 align="center">Hello, I'm liam!</h1>
-<h3 align="center">data scientist specializing in cloud machine learning</h3>
+# Liam Cullen
 
-<p align="left">
-</p>
+I build Power BI semantic models for manufacturing, pricing and member-services teams, and I check that every total ties back to the source before anyone uses it.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.ruby-lang.org/en/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="ruby" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+Most of that work is on company data, so it lives on my site as write-ups with redacted screenshots: [liamcullenmall.com](https://liamcullenmall.com)
 
+- Packaging-fee (EPR) model: a star schema at shipped-line grain that showed the old estimate was 11 times too low
+- Qlik to Power BI migration: 1,040 of 1,040 sales checks matched before cutover
+- Plant on-time, in-full analysis: a bridge-table model so jobs on two machines aren't counted twice
+- Customer price list generator: Python and SQL Server, 63 workbooks rebuilt nightly from ERP pricing rules
+- Salesforce to Dynamics 365: a member-services data model rebuilt in Dataverse
+
+What's on GitHub is work I can share in full. Right now that's [snowflake-dbt-fulfillment](https://github.com/liamcmall/snowflake-dbt-fulfillment), a dbt project I'm building to learn Snowflake. Its tests reconcile every mart back to the source, and a script plants bugs to show the tests fail when they should.
+
+Tools: Power BI, DAX, Power Query, Tabular Editor 3, DAX Studio, SQL Server, Python, Microsoft Fabric, Dataverse, Dynamics 365, Power Apps, Power Automate
+
+[LinkedIn](https://www.linkedin.com/in/liamcullenmall/)
